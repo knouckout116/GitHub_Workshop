@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>Enter your name: </label>
+        <input type="text" id="name">
+        <p id="error_name"></p>
+        <br>
+        <label>Enter your password :</label>
+        <input id="password" type="text">
+        <br>
+        <label>Confirm password : </label>
+        <input id="confirm_password" type="text">
+
+        <br>
+        <input id="phone" type="text" onkeyup="validition()">
+
+        <p id="error_password"></p>
+        <br>
+        <input type="submit" onclick="validition()" id="btn" >
+    </form>
+</body>
+</html>
+<script>
+    function validition(){
+        let name = document.getElementById('name').value;
+        let pass = document.getElementById('password').value;
+        let con_pass= document.getElementById('confirm_password').value;
+        let phone = document.getElementById('phone').value;
+        let patten = /^[0-9]{10}$/;
+        if(name=="")
+    {
+        alert("Enter your name");
+    }
+    if(!patten.test(phone)){
+        alert("Enter proper phone number");
+    }
+    }
+</script>

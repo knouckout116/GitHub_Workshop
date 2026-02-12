@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form >
+        <input type="text" id="email" placeholder="Enter your email">
+        <p></p>
+        <br>
+        <input type="password" id="password" placeholder="Enter Password">
+        <p></p>
+        <br>
+        <button onclick="validate()">Submit</button>
+    </form>
+</body>
+</html>
+<script>
+    function validate()
+    {
+        let valid =true;
+        let email = document.getElementById("email").value;
+        let password = document.getElementById("password").value;
+        let emailValidate = /^[a-zA-Z0-9.#_]+@[a-zA-Z]+\.[a-zA-Z]{2,}$/;
+        let passValidate = /^[a-zA-Z0-9]{8,}$/;
+        if(emailValidate.test(email))
+    {
+        document.getElementsByTagName("p")[0].innerHTML="Valid";
+        valid=true;
+    }
+    else{
+        document.getElementsByTagName("p")[0].innerHTML="In-Valid";
+        valid=false;
+    }
+     if(passValidate.test(password))
+    {
+        document.getElementsByTagName("p")[1].innerHTML="Valid";
+        valid=true;
+    }
+    else{
+        document.getElementsByTagName("p")[1].innerHTML="In-Valid";
+        valid=false;
+    }
+    return valid;
+    }
+</script>

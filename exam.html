@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    
+    <style>
+        .hidden {
+            display: none;
+        }
+        .anuj {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <p class="anuj">hello my name is anuj1</p>
+    <p class="anuj">hello my name is anuj2</p>
+    <p class="anuj">hello my name is anuj3</p>
+    
+    <p>Some other text content here.</p>
+    
+    <button onclick="just()">just click it</button>
+</body>
+<script>
+        function just() {
+            // Using jQuery to toggle the 'hidden' class on all items with class 'anuj'
+            $(".anuj").toggleClass("hidden");
+
+            // Your Promise logic still works fine:
+            let pass = 123;
+            let pro = new Promise((resolve, reject) => {
+                if(pass === 123) {
+                       resolve("Done");
+                } else {
+                    reject("Wrong");
+                }
+            });
+            pro.then((msg) => console.log(msg));
+        }
+
+        $(document).ready(() => {
+            // This will run as soon as the page loads
+            $(".anuj").css("color", "black");
+            console.log("jQuery is working!");
+        });
+    </script>
+</html>

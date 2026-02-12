@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <Input type="text" id="email" onkeyup="valid()"></Input>
+
+        <br>
+        <!--<input type="submit">-->
+    </form>
+    <p id="p1">min = in-valid</p><br>
+    <p id="p2">capital = in-Valid</p><br>
+    <br>
+    <p id="p3">Specical Char = in-Valid</p>
+    <br>
+    <p id="p4">number = in-valid</p>
+</body>
+</html>
+<script>
+    function valid(){
+        let e = document.getElementById("email").value;
+        let pat1 = /^[A-Za-z0-9#$@!.]{8,}$/;
+        let pat2 = /[A-Z]+/;
+        let pat3 = /[@#$!]+/;
+        let pat4 = /[0-9]+/;
+        if(pat1.test(e))
+    {
+        document.getElementById("p1").innerHTML="min = Valid";
+    }
+    else{
+        document.getElementById("p1").innerHTML="min = in-Valid";
+    }
+    if(pat2.test(e))
+    {
+        document.getElementById("p2").innerHTML="capital = Valid";
+    }
+    else{
+        document.getElementById("p2").innerHTML="capital = in-Valid";
+    }
+    if(pat3.test(e)){
+        document.getElementById("p3").innerHTML="Specical Char = Valid";
+    }
+    else{
+        document.getElementById("p3").innerHTML="Specical Char = in-Valid";
+    }
+    if(pat4.test(e)){
+        document.getElementById("p4").innerHTML="number = valid";
+    }
+    else{
+        document.getElementById("p4").innerHTML="number = in-Valid";
+    }
+    }
+</script>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="city">
+    <button onclick="trrry()">submit</button>
+    <p></p>
+</body>
+</html>
+<script>
+    let a = new Array();
+    // let b = a.replace("ta","Mehta");
+    console.log(typeof(a));
+// console.log(c);block scope
+    function fetch()
+    {
+        let city = document.getElementById("city").value;
+        let url = `https://wttr.in/${city}?format=3`;
+        fetch(url).then(Response => Response.text()).then(data=>{
+            document.getElementsByTagName("p")[0].innerHTML=data[0];
+        });
+    }
+    function trrry(){
+        let tpircsavaj = 1;
+        console.log(a);
+    }
+</script>

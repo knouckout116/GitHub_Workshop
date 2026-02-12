@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <input id="textbox_1" type="text">
+        <br>
+        <button onclick="AddItem()" id="btnadd">Add</button>
+        <br>
+        <br>
+        <button onclick="RemoveItem()" id="btnremove">Remove</button>
+    </form>
+    <div id="display">
+    </div>
+</body>
+</html>
+<script>
+    function AddItem()
+    {
+        let cart = [];
+        let display = document.getElementById("display");
+        let text = document.getElementById("textbox_1");
+        cart.push(text.value);
+        text.value="";
+        display.innerHTML=`<p>${cart}</p>`;
+    }
+    
+    function RemoveItem()
+    {
+        let cart = [];
+        let display = document.getElementById("display");
+        let text = document.getElementById("textbox_1");
+        cart.pop(text.value);
+        text.value="";
+        display.innerHTML=`<p>${cart}</p>`;
+    }
+</script>

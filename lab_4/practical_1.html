@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p1">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem soluta, beatae quia vel accusantium sunt repellat provident iure error, eum iusto, inventore modi ipsa. Provident, beatae voluptatem. Possimus, deserunt commodi.</p>
+    <br>
+    <button id="btn" onclick="change()">Change</button>
+</body>
+</html>
+<script>
+    function change()
+    {
+       
+        
+        let text = document.getElementById("p1");
+        let colors=["green","yellow","blue","red"];
+        //  console.log(text);
+         text.style.color=colors[Math.random()*10];
+         let int = Math.random()*4;
+         console.log();
+         
+         text.style.background=colors[parseInt(int)];
+    }
+</script>

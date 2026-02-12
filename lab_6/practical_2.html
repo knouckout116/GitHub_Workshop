@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <textarea onkeyup="fetch()"></textarea>
+    <p></p>
+</body>
+</html>
+<script>
+    function fetch()
+    {
+        let text = document.getElementsByTagName("textarea")[0];
+        let p = document.getElementsByTagName("p");
+        let current = text.value.length;
+        let remaining=100-current;
+
+        document.getElementsByTagName("p")[0].innerHTML="Current :"+current+" Remaining :"+remaining;
+    }
+</script>
